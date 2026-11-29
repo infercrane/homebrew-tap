@@ -1,27 +1,27 @@
 class Infercrane < Formula
-  desc "Operate self-hosted models behind one OpenAI-compatible endpoint"
+  desc "Run open models you own, with every change proven on your own traffic"
   homepage "https://github.com/infercrane/infercrane"
   # Generated release formulae substitute these template values from checksums.txt.
-  version "2.1.0"
+  version "2.2.0"
   license "Apache-2.0"
 
   on_macos do
     if Hardware::CPU.arm?
-      url "https://github.com/infercrane/infercrane/releases/download/v2.1.0/infercrane_2.1.0_darwin_arm64.tar.gz"
-      sha256 "cbb13cf24c9019f8a92cf63c092def6b4e162df4c37dcfee7bbd809a7ecc0bf3"
+      url "https://github.com/infercrane/infercrane/releases/download/v2.2.0/infercrane_2.2.0_darwin_arm64.tar.gz"
+      sha256 "188d1f61f093e63cf99105cfcc7dc3fde07c640722fc0243859d08a0068f573d"
     else
-      url "https://github.com/infercrane/infercrane/releases/download/v2.1.0/infercrane_2.1.0_darwin_amd64.tar.gz"
-      sha256 "441958f1d8f9dfbc34caa9c8d62134c4f585f3662577be0fd31f26ddcd3da74d"
+      url "https://github.com/infercrane/infercrane/releases/download/v2.2.0/infercrane_2.2.0_darwin_amd64.tar.gz"
+      sha256 "17151ed69d24159189fcbdbfa515929469c80dca5a2c2fc95a900418df034132"
     end
   end
 
   on_linux do
     if Hardware::CPU.arm?
-      url "https://github.com/infercrane/infercrane/releases/download/v2.1.0/infercrane_2.1.0_linux_arm64.tar.gz"
-      sha256 "eb91c349c4e0ef9e9f6de3a8c6f67db732109e028d5aa19b1100805cafda2bf6"
+      url "https://github.com/infercrane/infercrane/releases/download/v2.2.0/infercrane_2.2.0_linux_arm64.tar.gz"
+      sha256 "ce457161acf185eca020b843cf7bb614bd4e2d74f6203722f7ef9758f0d2afb3"
     else
-      url "https://github.com/infercrane/infercrane/releases/download/v2.1.0/infercrane_2.1.0_linux_amd64.tar.gz"
-      sha256 "3dddffb8037089dddd953b059f6f0ff4d515c03e55299c457572adbc2c1d4615"
+      url "https://github.com/infercrane/infercrane/releases/download/v2.2.0/infercrane_2.2.0_linux_amd64.tar.gz"
+      sha256 "64fae096af06b65a418816c6eb73cac2da8f21a56f92f9579f5662ec6c677ec3"
     end
   end
 
