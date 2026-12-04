@@ -2,26 +2,26 @@ class Infercrane < Formula
   desc "Run open models you own, with every change proven on your own traffic"
   homepage "https://github.com/infercrane/infercrane"
   # Generated release formulae substitute these template values from checksums.txt.
-  version "2.3.1"
+  version "2.4.0"
   license "Apache-2.0"
 
   on_macos do
     if Hardware::CPU.arm?
-      url "https://github.com/infercrane/infercrane/releases/download/v2.3.1/infercrane_2.3.1_darwin_arm64.tar.gz"
-      sha256 "fabf9ce07fb6e016d3bfa582c4e077ceda38b29fb2a2624d0adc62f7cc6f873d"
+      url "https://github.com/infercrane/infercrane/releases/download/v2.4.0/infercrane_2.4.0_darwin_arm64.tar.gz"
+      sha256 "de58e34d8e6c4e3591fceec19cfc97e984091827969e4ec262016ff7f67acc17"
     else
-      url "https://github.com/infercrane/infercrane/releases/download/v2.3.1/infercrane_2.3.1_darwin_amd64.tar.gz"
-      sha256 "69fc9093a08d5a7eee1ad542d1938683f1ccf5daa33e18d6fa6ee3c2ce561f86"
+      url "https://github.com/infercrane/infercrane/releases/download/v2.4.0/infercrane_2.4.0_darwin_amd64.tar.gz"
+      sha256 "00bf3e42d043fb1790ffd136f158a1c4099ac2566d2303785b30d1c465eb6f2b"
     end
   end
 
   on_linux do
     if Hardware::CPU.arm?
-      url "https://github.com/infercrane/infercrane/releases/download/v2.3.1/infercrane_2.3.1_linux_arm64.tar.gz"
-      sha256 "9712e9e54ab48d9a3111723aeec801cfb6288f0af25f2d04b02cb45c1c6150a5"
+      url "https://github.com/infercrane/infercrane/releases/download/v2.4.0/infercrane_2.4.0_linux_arm64.tar.gz"
+      sha256 "fa6af80a546deef5fa599c2d0eaa2927dd3f8943eed1ff3b466e3e28fcb0c887"
     else
-      url "https://github.com/infercrane/infercrane/releases/download/v2.3.1/infercrane_2.3.1_linux_amd64.tar.gz"
-      sha256 "a7e3d99f2a79c69f81a67176298ed686d84a1cc2883a4129098415959d362b85"
+      url "https://github.com/infercrane/infercrane/releases/download/v2.4.0/infercrane_2.4.0_linux_amd64.tar.gz"
+      sha256 "7ff6c33301a83c822689cb907d703224443de79eed300d3ca0ba94984e07491a"
     end
   end
 
